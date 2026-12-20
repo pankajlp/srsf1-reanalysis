@@ -107,7 +107,11 @@ constant. Among the 67 adults aged 32–87 its correlation with age is r = 0.201
 headline r = 0.85 is earned by telling children from the elderly.
 
 Two things keep this from being fatal. The mean-only baseline is privileged: it is
-told the band. And on the specific donor lines used in the screen the predictor is
+told the band, and it gets harder to beat the narrower the band is — a predictor
+with an honest 4-year error at every age would also lose inside a 10-year window.
+So this comparison is not a verdict on the model; it says the predictor's error is
+larger than the spread of what is being compared, which is what matters when it is
+used as a readout in that band. And on the specific donor lines used in the screen the predictor is
 well calibrated — mean predicted age 77.3 for a 79-year donor, 53.2 for 55, 67.0
 for 69, 66.9 for 68 — with a within-donor standard deviation of about 5 years
 across 6 Coriell lines with 3 or more samples. So it is a usable relative readout
