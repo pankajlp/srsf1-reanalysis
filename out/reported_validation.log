@@ -1,0 +1,36 @@
+samples: 464  cell lines: 93 
+            in reported validation
+set          FALSE TRUE
+  training     306    0
+  validation    53  105
+
+exclusion reasons:
+
+                                                   
+                                               411 
+Data used in process selection (SelectProcesses.R) 
+                                                53 
+
+cell lines in both sets: 17 
+
+--- as reported ---
+training set                                         n = 306   r = 0.987   R2 = 0.974   MAE =  3.29 y
+validation set, all                                  n = 158   r = 0.829   R2 = 0.686   MAE = 11.31 y
+validation the paper reports                         n = 105   r = 0.848   R2 = 0.720   MAE =  9.63 y
+
+--- the reported validation, split by donor independence ---
+  donors also in the training set                    n =  76   r = 0.868   R2 = 0.753   MAE =  8.80 y
+  donors the model has never seen                    n =  29   r = 0.125   R2 = 0.016   MAE = 11.78 y
+
+--- the whole validation set, split the same way ---
+  donors also in the training set                    n = 128   r = 0.843   R2 = 0.711   MAE = 11.10 y
+  donors the model has never seen                    n =  30   r = 0.083   R2 = 0.007   MAE = 12.18 y
+
+--- is the gap explained by a wider age range? ---
+  seen donors                      ages 0-87 (sd 30.8), MAE 8.80 y
+  unseen donors                    ages 29-77 (sd 13.6), MAE 11.78 y
+  restricted to the shared age range 29-77:
+    seen donors                                      n =  30   r = 0.207   R2 = 0.043   MAE = 13.54 y
+    unseen donors                                    n =  29   r = 0.125   R2 = 0.016   MAE = 11.78 y
+
+MAE gap (unseen minus seen) = 2.98 y; permutation p = 0.2841

@@ -1,0 +1,465 @@
+"SampleID","Library","Gene","Line","Donor_age_years","Passage","Dox","LibraryPrep","Set","In_reported_validation","Exclusion_reason","Published_prediction_years"
+"SRR7093809","Fleischer","NTg","Fibroblast",1,-1,"0","mRNA","training",FALSE,"",0.847443104687428
+"SRR7093810","Fleischer","NTg","Fibroblast",12,-1,"0","mRNA","training",FALSE,"",16.5031197820402
+"SRR7093811","Fleischer","NTg","Fibroblast",24,-1,"0","mRNA","training",FALSE,"",27.7326581894996
+"SRR7093812","Fleischer","NTg","Fibroblast",25,-1,"0","mRNA","training",FALSE,"",34.5178907911056
+"SRR7093815","Fleischer","NTg","Fibroblast",26,-1,"0","mRNA","training",FALSE,"",33.0791675374188
+"SRR7093819","Fleischer","NTg","Fibroblast",30,-1,"0","mRNA","training",FALSE,"",32.4171192404437
+"SRR7093820","Fleischer","NTg","Fibroblast",30,-1,"0","mRNA","training",FALSE,"",41.0971515734742
+"SRR7093822","Fleischer","NTg","Fibroblast",30,-1,"0","mRNA","training",FALSE,"",38.8729421046088
+"SRR7093823","Fleischer","NTg","Fibroblast",43,-1,"0","mRNA","training",FALSE,"",45.8234191292773
+"SRR7093824","Fleischer","NTg","Fibroblast",44,-1,"0","mRNA","training",FALSE,"",52.1889395229866
+"SRR7093827","Fleischer","NTg","Fibroblast",50,-1,"0","mRNA","training",FALSE,"",57.533156146474
+"SRR7093828","Fleischer","NTg","Fibroblast",46,-1,"0","mRNA","training",FALSE,"",56.1323589521446
+"SRR7093829","Fleischer","NTg","Fibroblast",50,-1,"0","mRNA","training",FALSE,"",49.2222461574959
+"SRR7093831","Fleischer","NTg","Fibroblast",47,-1,"0","mRNA","training",FALSE,"",46.7314259921248
+"SRR7093833","Fleischer","NTg","Fibroblast",43,-1,"0","mRNA","training",FALSE,"",47.1304854105991
+"SRR7093834","Fleischer","NTg","Fibroblast",44,-1,"0","mRNA","training",FALSE,"",41.7443951997408
+"SRR7093836","Fleischer","NTg","Fibroblast",46,-1,"0","mRNA","training",FALSE,"",44.7111713874404
+"SRR7093839","Fleischer","NTg","Fibroblast",61,-1,"0","mRNA","training",FALSE,"",50.0133691245864
+"SRR7093841","Fleischer","NTg","Fibroblast",62,-1,"0","mRNA","training",FALSE,"",55.6700689219344
+"SRR7093844","Fleischer","NTg","Fibroblast",66,-1,"0","mRNA","training",FALSE,"",67.2639529076706
+"SRR7093845","Fleischer","NTg","Fibroblast",67,-1,"0","mRNA","training",FALSE,"",63.2138268605218
+"SRR7093846","Fleischer","NTg","Fibroblast",67,-1,"0","mRNA","training",FALSE,"",62.3438430263778
+"SRR7093847","Fleischer","NTg","Fibroblast",68,-1,"0","mRNA","training",FALSE,"",64.3887405314717
+"SRR7093848","Fleischer","NTg","Fibroblast",68,-1,"0","mRNA","training",FALSE,"",58.5556945478164
+"SRR7093849","Fleischer","NTg","Fibroblast",69,-1,"0","mRNA","training",FALSE,"",64.1186163646976
+"SRR7093850","Fleischer","NTg","Fibroblast",69,-1,"0","mRNA","training",FALSE,"",64.4985440995466
+"SRR7093851","Fleischer","NTg","Fibroblast",83,-1,"0","mRNA","training",FALSE,"",71.2603021928562
+"SRR7093852","Fleischer","NTg","Fibroblast",83,-1,"0","mRNA","training",FALSE,"",76.0666208133844
+"SRR7093853","Fleischer","NTg","Fibroblast",83,-1,"0","mRNA","training",FALSE,"",69.5429908214126
+"SRR7093854","Fleischer","NTg","Fibroblast",84,-1,"0","mRNA","training",FALSE,"",77.1663143030286
+"SRR7093855","Fleischer","NTg","Fibroblast",84,-1,"0","mRNA","training",FALSE,"",85.3219263481176
+"SRR7093856","Fleischer","NTg","Fibroblast",84,-1,"0","mRNA","training",FALSE,"",81.6917966084347
+"SRR7093861","Fleischer","NTg","Fibroblast",86,-1,"0","mRNA","training",FALSE,"",78.2659118967017
+"SRR7093863","Fleischer","NTg","Fibroblast",86,-1,"0","mRNA","training",FALSE,"",84.8069942021188
+"SRR7093864","Fleischer","NTg","Fibroblast",87,-1,"0","mRNA","training",FALSE,"",84.6195894498413
+"SRR7093869","Fleischer","NTg","Fibroblast",89,-1,"0","mRNA","training",FALSE,"",88.8341191367632
+"SRR7093872","Fleischer","NTg","Fibroblast",92,-1,"0","mRNA","training",FALSE,"",99.9145780484425
+"SRR7093876","Fleischer","NTg","Fibroblast",3,-1,"0","mRNA","training",FALSE,"",5.87696045691527
+"SRR7093877","Fleischer","NTg","Fibroblast",3,-1,"0","mRNA","training",FALSE,"",4.38193096382291
+"SRR7093879","Fleischer","NTg","Fibroblast",6,-1,"0","mRNA","training",FALSE,"",4.60119177386909
+"SRR7093880","Fleischer","NTg","Fibroblast",7,-1,"0","mRNA","training",FALSE,"",6.32802270344076
+"SRR7093881","Fleischer","NTg","Fibroblast",7,-1,"0","mRNA","training",FALSE,"",6.95679460177328
+"SRR7093884","Fleischer","NTg","Fibroblast",9,-1,"0","mRNA","training",FALSE,"",13.308486024843
+"SRR7093885","Fleischer","NTg","Fibroblast",10,-1,"0","mRNA","training",FALSE,"",8.64280188891979
+"SRR7093890","Fleischer","NTg","Fibroblast",13,-1,"0","mRNA","training",FALSE,"",16.428082115539
+"SRR7093891","Fleischer","NTg","Fibroblast",16,-1,"0","mRNA","training",FALSE,"",16.1664817644238
+"SRR7093892","Fleischer","NTg","Fibroblast",17,-1,"0","mRNA","training",FALSE,"",20.2015813749012
+"SRR7093893","Fleischer","NTg","Fibroblast",17,-1,"0","mRNA","training",FALSE,"",14.3641278690242
+"SRR7093895","Fleischer","NTg","Fibroblast",19,-1,"0","mRNA","training",FALSE,"",26.4165087177201
+"SRR7093896","Fleischer","NTg","Fibroblast",19,-1,"0","mRNA","training",FALSE,"",30.0879557361054
+"SRR7093899","Fleischer","NTg","Fibroblast",20,-1,"0","mRNA","training",FALSE,"",28.1363007591118
+"SRR7093901","Fleischer","NTg","Fibroblast",31,-1,"0","mRNA","training",FALSE,"",28.1946318933087
+"SRR7093903","Fleischer","NTg","Fibroblast",32,-1,"0","mRNA","training",FALSE,"",33.9763381145481
+"SRR7093905","Fleischer","NTg","Fibroblast",33,-1,"0","mRNA","training",FALSE,"",30.7488487323902
+"SRR7093906","Fleischer","NTg","Fibroblast",37,-1,"0","mRNA","training",FALSE,"",33.1443354668822
+"SRR7093907","Fleischer","NTg","Fibroblast",37,-1,"0","mRNA","training",FALSE,"",37.6097881395701
+"SRR7093908","Fleischer","NTg","Fibroblast",37,-1,"0","mRNA","training",FALSE,"",38.534182418213
+"SRR7093910","Fleischer","NTg","Fibroblast",51,-1,"0","mRNA","training",FALSE,"",50.501493338228
+"SRR7093911","Fleischer","NTg","Fibroblast",52,-1,"0","mRNA","training",FALSE,"",50.7238307531314
+"SRR7093915","Fleischer","NTg","Fibroblast",71,-1,"0","mRNA","training",FALSE,"",57.0092200920452
+"SRR7093918","Fleischer","NTg","Fibroblast",80,-1,"0","mRNA","training",FALSE,"",60.3893194186789
+"SRR7093919","Fleischer","NTg","Fibroblast",94,-1,"0","mRNA","training",FALSE,"",90.7548498626904
+"SRR7093920","Fleischer","NTg","Fibroblast",89,-1,"0","mRNA","training",FALSE,"",94.3138312995362
+"SRR7093921","Fleischer","NTg","Fibroblast",87,-1,"0","mRNA","training",FALSE,"",89.7404668962873
+"SRR7093922","Fleischer","NTg","Fibroblast",90,-1,"0","mRNA","training",FALSE,"",89.6523952585173
+"SRR7093923","Fleischer","NTg","Fibroblast",89,-1,"0","mRNA","training",FALSE,"",91.5808517962613
+"SRR7093924","Fleischer","NTg","Fibroblast",86,-1,"0","mRNA","training",FALSE,"",90.9817915322886
+"SRR7093926","Fleischer","NTg","Fibroblast",87,-1,"0","mRNA","training",FALSE,"",85.657696603653
+"SRR7093927","Fleischer","NTg","Fibroblast",22,-1,"0","mRNA","training",FALSE,"",28.0457510356189
+"SRR7093928","Fleischer","NTg","Fibroblast",25,-1,"0","mRNA","training",FALSE,"",26.7300320029119
+"SRR7093929","Fleischer","NTg","Fibroblast",29,-1,"0","mRNA","training",FALSE,"",23.8015615472967
+"SRR7093930","Fleischer","NTg","Fibroblast",24,-1,"0","mRNA","training",FALSE,"",35.0194360478296
+"SRR7093933","Fleischer","NTg","Fibroblast",21,-1,"0","mRNA","training",FALSE,"",29.2908632843221
+"SRR7093934","Fleischer","NTg","Fibroblast",67,-1,"0","mRNA","training",FALSE,"",65.7409347091714
+"SRR7093935","Fleischer","NTg","Fibroblast",67,-1,"0","mRNA","training",FALSE,"",66.2629874356736
+"SRR7093936","Fleischer","NTg","Fibroblast",68,-1,"0","mRNA","training",FALSE,"",65.7475478181274
+"SRR7093937","Fleischer","NTg","Fibroblast",82,-1,"0","mRNA","training",FALSE,"",69.8505761183528
+"SRR7093938","Fleischer","NTg","Fibroblast",66,-1,"0","mRNA","training",FALSE,"",49.0027950553335
+"SRR7093939","Fleischer","NTg","Fibroblast",68,-1,"0","mRNA","training",FALSE,"",64.5879554243364
+"SRR7093940","Fleischer","NTg","Fibroblast",70,-1,"0","mRNA","training",FALSE,"",66.7021481052308
+"SRR7093941","Fleischer","NTg","Fibroblast",69,-1,"0","mRNA","training",FALSE,"",55.5714605400158
+"S2","LIB047784","NTg","AG12587",69,8,"0","Total","training",FALSE,"",72.6418585344663
+"S3","LIB047784","NTg","AG13349A",86,12,"0","Total","training",FALSE,"",78.6629340710661
+"S4","LIB047784","NTg","AG08433C",94,3,"0","Total","training",FALSE,"",92.3301642076409
+"S15","LIB048130","NTg","AG08433C",94,4,"0","Total","training",FALSE,"",91.2734582231671
+"S17","LIB049469","NTg","AG11557A",36,5,"0","Total","training",FALSE,"",34.6688258891786
+"S21","LIB049469","NTg","AG05192B",55,5,"0","Total","training",FALSE,"",58.3711488750763
+"S29","LIB049469","NTg","AG04064B",92,5,"0","Total","training",FALSE,"",89.0868084971927
+"S33","LIB050518","NTg","AG08906",41,5,"0","Total","training",FALSE,"",46.8742912441281
+"S34","LIB050518","NTg","AG12657",55,6,"0","Total","training",FALSE,"",45.5468107754253
+"S35","LIB050518","NTg","AG05186",52,4,"0","Total","training",FALSE,"",46.6507456965778
+"S36","LIB050518","NTg","AG13369",68,9,"0","Total","training",FALSE,"",60.9615003862933
+"S37","LIB050518","NTg","AG10883",60,3,"0","Total","training",FALSE,"",62.9547140032346
+"S38","LIB050518","NTg","AG16359",79,7,"0","Total","training",FALSE,"",80.6850128587746
+"S39","LIB050518","NTg","AG07141",66,4,"0","Total","training",FALSE,"",69.4489442965303
+"S53","LIB052643","mTagBFP2","AG12657",55,11,"1000","mRNA","training",FALSE,"",56.7100094593944
+"S56","LIB052643","mTagBFP2","AG16359",79,12,"1000","mRNA","training",FALSE,"",74.0400024944722
+"A183","LIB052667","mTagBFP2","AG12657",55,12,"1000","mRNA","training",FALSE,"",56.8954336769548
+"A184","LIB052667","mTagBFP2","AG12657",55,12,"1000","mRNA","training",FALSE,"",60.1869553073153
+"A186","LIB052667","NTg","AG12657",55,9,"1000","mRNA","training",FALSE,"",51.6346932965604
+"C181","LIB052667","mTagBFP2","AG16359",79,13,"1000","mRNA","training",FALSE,"",71.733333668734
+"C183","LIB052667","NTg","AG16359",79,10,"1000","mRNA","training",FALSE,"",89.7269029589633
+"S65","LIB053449","mTagBFP2","AG06294A",65,10,"1000","mRNA","training",FALSE,"",68.0401656634405
+"S111","LIB053907","mTagBFP2","AG06294A",65,9,"2000","mRNA","training",FALSE,"",71.2373128162427
+"S113","LIB053907","NTg","AG06294A",65,7,"0","mRNA","training",FALSE,"",62.2162001011307
+"S131","LIB053907","mTagBFP2","AG16359",79,13,"2000","mRNA","training",FALSE,"",81.704628063475
+"S132","LIB053907","NTg","AG16359",79,9,"0","mRNA","training",FALSE,"",75.2158059604258
+"S90","LIB053907","mTagBFP2","AG12657",55,11,"2000","mRNA","training",FALSE,"",55.4726027554981
+"S92","LIB053907","NTg","AG12657",55,9,"0","mRNA","training",FALSE,"",60.6631401607712
+"S93","LIB053907","NTg","AG12657",55,9,"0","mRNA","training",FALSE,"",51.8828292780289
+"S148","LIB054839","mTagBFP2","AG12657",55,12,"2000","mRNA","training",FALSE,"",47.0863787517667
+"S149","LIB054839","mTagBFP2","AG12657",55,12,"2000","mRNA","training",FALSE,"",56.0507883317442
+"S158","LIB054839","mTagBFP2","AG16359",79,12,"2000","mRNA","training",FALSE,"",76.9054499516959
+"S159","LIB054839","mTagBFP2","AG16359",79,12,"2000","mRNA","training",FALSE,"",79.1934012886016
+"S172","LIB054839","mTagBFP2","AG13369",68,12,"2000","mRNA","training",FALSE,"",69.2627438060238
+"S229","LIB054839","mTagBFP2","AG09697",67,8,"2000","mRNA","training",FALSE,"",71.0545433540249
+"S231","LIB054839","NTg","AG09697",67,5,"0","mRNA","training",FALSE,"",71.4297266529054
+"S232","LIB054839","NTg","AG12657",55,9,"0","mRNA","training",FALSE,"",50.8067436320628
+"S234","LIB054839","NTg","AG16359",79,9,"0","mRNA","training",FALSE,"",75.6943323702195
+"S235","LIB054839","NTg","AG16359",79,9,"0","mRNA","training",FALSE,"",73.3633353508029
+"S254","LIB054839","mTagBFP2","AG13369",68,12,"2000","mRNA","training",FALSE,"",72.640360029414
+"S255","LIB054839","mTagBFP2","AG13369",68,12,"2000","mRNA","training",FALSE,"",62.8866845945007
+"S257","LIB054839","NTg","AG13369",68,9,"2000","mRNA","training",FALSE,"",72.6877305377525
+"S276","LIB054839","mTagBFP2","AG12587",69,12,"2000","mRNA","training",FALSE,"",67.0946832947717
+"S279","LIB054839","NTg","AG12587",69,9,"2000","mRNA","training",FALSE,"",62.3688638939277
+"S280","LIB054839","NTg","AG06294A",65,7,"0","mRNA","training",FALSE,"",68.6732581617016
+"S281","LIB054839","NTg","AG06294A",65,7,"0","mRNA","training",FALSE,"",63.2350501841024
+"S284","LIB054839","NTg","AG12657",55,9,"1000","mRNA","training",FALSE,"",49.1387156819592
+"S285","LIB054839","NTg","AG12657",55,9,"1000","mRNA","training",FALSE,"",53.055478583052
+"S286","LIB054839","NTg","AG06294A",65,5,"1000","mRNA","training",FALSE,"",65.6430287989978
+"S287","LIB054839","NTg","AG06294A",65,5,"1000","mRNA","training",FALSE,"",62.710133480944
+"S289","LIB054839","NTg","AG16359",79,10,"1000","mRNA","training",FALSE,"",75.941537593546
+"ERR1377116","LIBERR137716","NTg","dermalfibroblast",19,-1,"0","mRNA","training",FALSE,"",33.6913505849426
+"ERR1377120","LIBERR137716","NTg","dermalfibroblast",21,-1,"0","mRNA","training",FALSE,"",27.7941040775657
+"ERR1377122","LIBERR137716","NTg","dermalfibroblast",24,-1,"0","mRNA","training",FALSE,"",24.2643192134239
+"ERR1377124","LIBERR137716","NTg","dermalfibroblast",25,-1,"0","mRNA","training",FALSE,"",29.6344799000689
+"ERR1377125","LIBERR137716","NTg","dermalfibroblast",25,-1,"0","mRNA","training",FALSE,"",26.8143286975641
+"ERR1377128","LIBERR137716","NTg","dermalfibroblast",25,-1,"0","mRNA","training",FALSE,"",31.8745373716728
+"ERR1377129","LIBERR137716","NTg","dermalfibroblast",25,-1,"0","mRNA","training",FALSE,"",40.4965604588187
+"ERR1377130","LIBERR137716","NTg","dermalfibroblast",25,-1,"0","mRNA","training",FALSE,"",29.7657049201611
+"ERR1377134","LIBERR137716","NTg","dermalfibroblast",36,-1,"0","mRNA","training",FALSE,"",40.0863628475956
+"ERR1377136","LIBERR137716","NTg","dermalfibroblast",37,-1,"0","mRNA","training",FALSE,"",40.5622916026739
+"ERR1377140","LIBERR137716","NTg","dermalfibroblast",42,-1,"0","mRNA","training",FALSE,"",33.4210741190637
+"ERR1377142","LIBERR137716","NTg","dermalfibroblast",42,-1,"0","mRNA","training",FALSE,"",38.6902596178099
+"ERR1377144","LIBERR137716","NTg","dermalfibroblast",45,-1,"0","mRNA","training",FALSE,"",47.8388572752513
+"ERR1377147","LIBERR137716","NTg","dermalfibroblast",45,-1,"0","mRNA","training",FALSE,"",42.1875357942668
+"ERR1377148","LIBERR137716","NTg","dermalfibroblast",45,-1,"0","mRNA","training",FALSE,"",41.3909318122553
+"ERR1377152","LIBERR137716","NTg","dermalfibroblast",60,-1,"0","mRNA","training",FALSE,"",66.8644981372936
+"ERR1377153","LIBERR137716","NTg","dermalfibroblast",60,-1,"0","mRNA","training",FALSE,"",57.753447939698
+"ERR1377156","LIBERR137716","NTg","dermalfibroblast",60,-1,"0","mRNA","training",FALSE,"",54.3837457492415
+"ERR1377157","LIBERR137716","NTg","dermalfibroblast",60,-1,"0","mRNA","training",FALSE,"",56.0253603996769
+"ERR1377166","LIBERR137716","NTg","dermalfibroblast",65,-1,"0","mRNA","training",FALSE,"",58.2442693296588
+"ERR2608899","LIBERR260891","NTg","Fibroblast",87,-1,"0","Total","training",FALSE,"",80.2072177972294
+"ERR2608909","LIBERR260891","NTg","Fibroblast",10,-1,"0","Total","training",FALSE,"",11.1810486571121
+"ERR2699924","LIBERR270009","NTg","bima",42,0,"0","mRNA","training",FALSE,"",47.8867922990163
+"ERR2699929","LIBERR270009","NTg","cuhk",47,0,"0","mRNA","training",FALSE,"",47.9550479197567
+"ERR2699930","LIBERR270009","NTg","diku",62,0,"0","mRNA","training",FALSE,"",54.9764773778847
+"ERR2699931","LIBERR270009","NTg","dons",57,0,"0","mRNA","training",FALSE,"",58.3124963845194
+"ERR2699933","LIBERR270009","NTg","eika",47,0,"0","mRNA","training",FALSE,"",48.8625091226107
+"ERR2699940","LIBERR270009","NTg","eofe",47,0,"0","mRNA","training",FALSE,"",48.1059658007299
+"ERR2699942","LIBERR270009","NTg","euts",62,0,"0","mRNA","training",FALSE,"",67.1075019350477
+"ERR2699947","LIBERR270009","NTg","feec",62,0,"0","mRNA","training",FALSE,"",55.9070432000033
+"ERR2699950","LIBERR270009","NTg","fiaj",57,0,"0","mRNA","training",FALSE,"",53.706713482585
+"ERR2699959","LIBERR270009","NTg","gifk",57,0,"0","mRNA","training",FALSE,"",57.3023517019375
+"ERR2699967","LIBERR270009","NTg","hiaf",67,0,"0","mRNA","training",FALSE,"",65.6281926034684
+"ERR2699979","LIBERR270009","NTg","joxm",47,0,"0","mRNA","training",FALSE,"",57.8810349824405
+"ERR2699982","LIBERR270009","NTg","kuco",67,0,"0","mRNA","training",FALSE,"",66.4600329576512
+"ERR2699985","LIBERR270009","NTg","laey",72,0,"0","mRNA","training",FALSE,"",62.1467020741629
+"ERR2699988","LIBERR270009","NTg","lexy",62,0,"0","mRNA","training",FALSE,"",58.6348017272991
+"ERR2699991","LIBERR270009","NTg","lise",47,0,"0","mRNA","training",FALSE,"",52.7185524034178
+"ERR2699994","LIBERR270009","NTg","melw",62,0,"0","mRNA","training",FALSE,"",57.1854282572153
+"ERR2699997","LIBERR270009","NTg","naju",62,0,"0","mRNA","training",FALSE,"",60.51975648861
+"ERR2700000","LIBERR270009","NTg","nusw",67,0,"0","mRNA","training",FALSE,"",67.1484950278168
+"ERR2700011","LIBERR270009","NTg","ouvb",52,0,"0","mRNA","training",FALSE,"",50.2159254690674
+"ERR2700014","LIBERR270009","NTg","pahc",57,0,"0","mRNA","training",FALSE,"",63.3196766063703
+"ERR2700017","LIBERR270009","NTg","pamv",67,0,"0","mRNA","training",FALSE,"",61.3758705265965
+"ERR2700022","LIBERR270009","NTg","pipw",52,0,"0","mRNA","training",FALSE,"",49.0366551146689
+"ERR2700029","LIBERR270009","NTg","qaqx",62,0,"0","mRNA","training",FALSE,"",60.5079643467569
+"ERR2700034","LIBERR270009","NTg","qolg",37,0,"0","mRNA","training",FALSE,"",43.904713492331
+"ERR2700038","LIBERR270009","NTg","quls",57,0,"0","mRNA","training",FALSE,"",50.2070759082179
+"ERR2700041","LIBERR270009","NTg","rozh",67,0,"0","mRNA","training",FALSE,"",58.0241612526696
+"ERR2700043","LIBERR270009","NTg","rutc",62,0,"0","mRNA","training",FALSE,"",66.3107984704998
+"ERR2700045","LIBERR270009","NTg","sebz",57,0,"0","mRNA","training",FALSE,"",60.9637155818261
+"ERR2700052","LIBERR270009","NTg","tixi",72,0,"0","mRNA","training",FALSE,"",71.3894955348412
+"ERR2700055","LIBERR270009","NTg","tolg",72,0,"0","mRNA","training",FALSE,"",67.6652296601218
+"ERR2700059","LIBERR270009","NTg","tuju",52,0,"0","mRNA","training",FALSE,"",58.8480163744223
+"ERR2700061","LIBERR270009","NTg","ualf",57,0,"0","mRNA","training",FALSE,"",55.602503127252
+"ERR2700062","LIBERR270009","NTg","vabj",52,0,"0","mRNA","training",FALSE,"",48.3082301132938
+"ERR2700064","LIBERR270009","NTg","vass",32,0,"0","mRNA","training",FALSE,"",35.8672991130995
+"ERR2700074","LIBERR270009","NTg","wuye",32,0,"0","mRNA","training",FALSE,"",49.3022978864021
+"ERR2700077","LIBERR270009","NTg","xojn",52,0,"0","mRNA","training",FALSE,"",53.8219848303448
+"ERR2700089","LIBERR270009","NTg","zoxy",62,0,"0","mRNA","training",FALSE,"",62.3801794577009
+"SRR10836668","LIBSRR108366","NTg","Fib",31,0,"0","mRNA","training",FALSE,"",28.1508022782988
+"SRR10836669","LIBSRR108366","NTg","Fib",22,0,"0","mRNA","training",FALSE,"",19.9057430364608
+"SRR10836673","LIBSRR108366","NTg","Fib",55,0,"0","mRNA","training",FALSE,"",55.1949835950725
+"SRR15095913","LIBSRR150962","NTg","hFB12",18,6,"0","Total","training",FALSE,"",23.1184543829552
+"SRR15095914","LIBSRR150962","NTg","hFB12",18,9,"0","Total","training",FALSE,"",18.8928492286364
+"SRR15095915","LIBSRR150962","NTg","hFB12",18,12,"0","Total","training",FALSE,"",19.4707793756795
+"SRR15095916","LIBSRR150962","NTg","hFB12",18,15,"0","Total","training",FALSE,"",15.4698262555069
+"SRR15095917","LIBSRR150962","NTg","hFB12",18,18,"0","Total","training",FALSE,"",21.7725928574075
+"SRR15095918","LIBSRR150962","NTg","hFB12",18,21,"0","Total","training",FALSE,"",14.7980206726769
+"SRR15095920","LIBSRR150962","NTg","hFB12",18,27,"0","Total","training",FALSE,"",21.0605352692704
+"SRR15095921","LIBSRR150962","NTg","hFB12",18,30,"0","Total","training",FALSE,"",15.8093149122548
+"SRR15095922","LIBSRR150962","NTg","hFB12",18,33,"0","Total","training",FALSE,"",16.3930786767377
+"SRR15095923","LIBSRR150962","NTg","hFB12",18,36,"0","Total","training",FALSE,"",14.1787157863788
+"SRR15095925","LIBSRR150962","NTg","hFB13",18,9,"0","Total","training",FALSE,"",13.8153342650034
+"SRR15095926","LIBSRR150962","NTg","hFB13",18,12,"0","Total","training",FALSE,"",19.5205030969621
+"SRR15095928","LIBSRR150962","NTg","hFB13",18,18,"0","Total","training",FALSE,"",17.8774378391228
+"SRR15095931","LIBSRR150962","NTg","hFB13",18,27,"0","Total","training",FALSE,"",18.7085774587782
+"SRR15095932","LIBSRR150962","NTg","hFB13",18,30,"0","Total","training",FALSE,"",18.3880136628236
+"SRR15095933","LIBSRR150962","NTg","hFB13",18,33,"0","Total","training",FALSE,"",23.9130768162787
+"SRR15095934","LIBSRR150962","NTg","hFB13",18,36,"0","Total","training",FALSE,"",17.4203929746455
+"SRR15095935","LIBSRR150962","NTg","hFB14",0,10,"0","Total","training",FALSE,"",-0.0847846052472647
+"SRR15095936","LIBSRR150962","NTg","hFB14",0,13,"0","Total","training",FALSE,"",-0.190272212166972
+"SRR15095938","LIBSRR150962","NTg","hFB14",0,19,"0","Total","training",FALSE,"",0.0579730365764726
+"SRR15095939","LIBSRR150962","NTg","hFB14",0,22,"0","Total","training",FALSE,"",-0.0779652520847107
+"SRR15095940","LIBSRR150962","NTg","hFB14",0,25,"0","Total","training",FALSE,"",0.275856775890826
+"SRR15095942","LIBSRR150962","NTg","",18,0,"0","Total","training",FALSE,"",23.537983815705
+"SRR15095962","LIBSRR150962","NTg","",18,0,"0","Total","training",FALSE,"",16.2236036863106
+"SRR15096149","LIBSRR150962","NTg","hFB12",18,4,"0","Total","training",FALSE,"",22.5865721181032
+"SRR15096150","LIBSRR150962","NTg","hFB12",18,5,"0","Total","training",FALSE,"",12.8069873399288
+"SRR15096151","LIBSRR150962","NTg","hFB12",18,6,"0","Total","training",FALSE,"",16.8314225250669
+"SRR15096152","LIBSRR150962","NTg","hFB12",18,7,"0","Total","training",FALSE,"",15.8676540321117
+"SRR15096153","LIBSRR150962","NTg","hFB12",18,20,"0","Total","training",FALSE,"",13.4325870249273
+"SRR15096154","LIBSRR150962","NTg","hFB12",18,22,"0","Total","training",FALSE,"",19.5338867166594
+"SRR15096187","LIBSRR150962","NTg","hFB13",18,4,"0","Total","training",FALSE,"",16.5257622254133
+"SRR15096188","LIBSRR150962","NTg","hFB13",18,5,"0","Total","training",FALSE,"",15.8314438011695
+"SRR15096189","LIBSRR150962","NTg","hFB13",18,6,"0","Total","training",FALSE,"",19.4084917589473
+"SRR15096190","LIBSRR150962","NTg","hFB13",18,7,"0","Total","training",FALSE,"",18.5874863936618
+"SRR15096191","LIBSRR150962","NTg","hFB13",18,8,"0","Total","training",FALSE,"",18.7058995403613
+"SRR15096192","LIBSRR150962","NTg","hFB13",18,9,"0","Total","training",FALSE,"",17.8809576924103
+"SRR15096193","LIBSRR150962","NTg","hFB13",18,10,"0","Total","training",FALSE,"",21.6982551571857
+"SRR15096194","LIBSRR150962","NTg","hFB13",18,11,"0","Total","training",FALSE,"",14.113463630088
+"SRR15096196","LIBSRR150962","NTg","hFB13",18,13,"0","Total","training",FALSE,"",17.3963535746843
+"SRR15096198","LIBSRR150962","NTg","hFB13",18,15,"0","Total","training",FALSE,"",12.5763562412594
+"SRR15096201","LIBSRR150962","NTg","hFB13",18,18,"0","Total","training",FALSE,"",14.4016680678693
+"SRR15096202","LIBSRR150962","NTg","hFB13",18,19,"0","Total","training",FALSE,"",15.8450767244245
+"SRR15096203","LIBSRR150962","NTg","hFB13",18,20,"0","Total","training",FALSE,"",17.7398211736292
+"SRR15096204","LIBSRR150962","NTg","hFB13",18,23,"0","Total","training",FALSE,"",20.8297509460173
+"SRR15096205","LIBSRR150962","NTg","hFB13",18,25,"0","Total","training",FALSE,"",19.5779673383278
+"SRR15096237","LIBSRR150962","NTg","",18,0,"0","Total","training",FALSE,"",21.9347712569239
+"SRR1736309","LIBSRR173636","NTg","MRC5",0,38,"0","Total","training",FALSE,"",-0.0701570261983058
+"SRR1736311","LIBSRR173636","NTg","MRC5",0,38,"0","Total","training",FALSE,"",0.0294677188756602
+"SRR1736315","LIBSRR173636","NTg","MRC5",0,42,"0","Total","training",FALSE,"",0.0956036914002634
+"SRR1736316","LIBSRR173636","NTg","MRC5",0,42,"0","Total","training",FALSE,"",-0.120067463223664
+"SRR1736321","LIBSRR173636","NTg","MRC5",0,48,"0","Total","training",FALSE,"",0.0260554791636007
+"SRR1736322","LIBSRR173636","NTg","MRC5",0,48,"0","Total","training",FALSE,"",0.369027617884078
+"SRR1736323","LIBSRR173636","NTg","MRC5",0,48,"0","Total","training",FALSE,"",0.216464812834549
+"SRR1736327","LIBSRR173636","NTg","MRC5",0,52,"0","Total","training",FALSE,"",0.0012155943114982
+"SRR1736329","LIBSRR173636","NTg","MRC5",0,52,"0","Total","training",FALSE,"",0.086811727409843
+"SRR1736336","LIBSRR173636","NTg","HFF",0,22,"0","Total","training",FALSE,"",-0.101472211876359
+"SRR1736337","LIBSRR173636","NTg","HFF",0,22,"0","Total","training",FALSE,"",-0.216213421732781
+"SRR1736342","LIBSRR173636","NTg","HFF",0,26,"0","Total","training",FALSE,"",0.0909297719828339
+"SRR1736343","LIBSRR173636","NTg","HFF",0,26,"0","Total","training",FALSE,"",0.086119257711494
+"SRR1736348","LIBSRR173636","NTg","HFF",0,30,"0","Total","training",FALSE,"",-0.265641221107055
+"SRR1736350","LIBSRR173636","NTg","HFF",0,30,"0","Total","training",FALSE,"",0.198755039102305
+"SRR1736354","LIBSRR173636","NTg","HFF",0,34,"0","Total","training",FALSE,"",-0.195835079985542
+"SRR1736361","LIBSRR173636","NTg","HFF",0,58,"0","Total","training",FALSE,"",-0.0856174220662208
+"SRR1736362","LIBSRR173636","NTg","HFF",0,58,"0","Total","training",FALSE,"",-0.107839533577253
+"SRR1736366","LIBSRR173636","NTg","HFF",0,74,"0","Total","training",FALSE,"",0.110592172578587
+"SRR1736367","LIBSRR173636","NTg","HFF",0,74,"0","Total","training",FALSE,"",-0.107402695988078
+"SRR1660534","LIBSRR275112","NTg","MRC5",0,72,"0","Total","training",FALSE,"",0.111859834563076
+"SRR1660535","LIBSRR275112","NTg","MRC5",0,72,"0","Total","training",FALSE,"",-0.0896283802985846
+"SRR1660536","LIBSRR275112","NTg","MRC5",0,72,"0","Total","training",FALSE,"",-0.000125506790963015
+"SRR1660537","LIBSRR275112","NTg","BJ",0,34,"0","Total","training",FALSE,"",0.0580427810913628
+"SRR1660538","LIBSRR275112","NTg","BJ",0,34,"0","Total","training",FALSE,"",0.000681756993736737
+"SRR1660539","LIBSRR275112","NTg","BJ",0,34,"0","Total","training",FALSE,"",0.183210727296209
+"SRR1660540","LIBSRR275112","NTg","BJ",0,72,"0","Total","training",FALSE,"",0.0392045314393321
+"SRR1660541","LIBSRR275112","NTg","BJ",0,72,"0","Total","training",FALSE,"",-0.0489151837097715
+"SRR1660542","LIBSRR275112","NTg","BJ",0,72,"0","Total","training",FALSE,"",0.208436834341116
+"SRR1660544","LIBSRR275112","NTg","HFF",0,16,"0","Total","training",FALSE,"",0.0448467454586234
+"SRR1660545","LIBSRR275112","NTg","HFF",0,16,"0","Total","training",FALSE,"",-0.0213219263870523
+"SRR1660546","LIBSRR275112","NTg","HFF",0,74,"0","Total","training",FALSE,"",0.201005852873335
+"SRR1660547","LIBSRR275112","NTg","HFF",0,74,"0","Total","training",FALSE,"",-0.0554413946772265
+"SRR1660548","LIBSRR275112","NTg","HFF",0,74,"0","Total","training",FALSE,"",-0.0222422773647993
+"SRR1660549","LIBSRR275112","NTg","IMR90",0,31,"0","Total","training",FALSE,"",0.0213926976782237
+"SRR1660550","LIBSRR275112","NTg","IMR90",0,31,"0","Total","training",FALSE,"",-0.165570851361841
+"SRR1660551","LIBSRR275112","NTg","IMR90",0,31,"0","Total","training",FALSE,"",0.0133407399026093
+"SRR1660553","LIBSRR275112","NTg","IMR90",0,57,"0","Total","training",FALSE,"",0.0977143811371277
+"SRR1660554","LIBSRR275112","NTg","IMR90",0,57,"0","Total","training",FALSE,"",0.427074575229936
+"SRR1660555","LIBSRR275112","NTg","WI38",0,35,"0","Total","training",FALSE,"",0.225162432519834
+"SRR1660557","LIBSRR275112","NTg","WI38",0,35,"0","Total","training",FALSE,"",-0.0137926286555147
+"SRR1660559","LIBSRR275112","NTg","WI38",0,57,"0","Total","training",FALSE,"",0.405316774356778
+"SRR1660560","LIBSRR275112","NTg","WI38",0,57,"0","Total","training",FALSE,"",0.00596692735505733
+"SRR2751110","LIBSRR275112","NTg","HFF",0,26,"0","Total","training",FALSE,"",0.177293982269658
+"SRR2751111","LIBSRR275112","NTg","HFF",0,26,"0","Total","training",FALSE,"",0.322759656670799
+"SRR2751114","LIBSRR275112","NTg","HFF",0,46,"0","Total","training",FALSE,"",-0.086165290219057
+"SRR2751115","LIBSRR275112","NTg","HFF",0,46,"0","Total","training",FALSE,"",0.394017092862252
+"SRR2751116","LIBSRR275112","NTg","HFF",0,64,"0","Total","training",FALSE,"",0.16894918881126
+"SRR2751117","LIBSRR275112","NTg","HFF",0,64,"0","Total","training",FALSE,"",0.197097423156332
+"SRR2751118","LIBSRR275112","NTg","HFF",0,64,"0","Total","training",FALSE,"",0.258042255224282
+"SRR2751119","LIBSRR275112","NTg","MRC5",0,42,"0","Total","training",FALSE,"",0.0682876566298742
+"SRR2751120","LIBSRR275112","NTg","MRC5",0,42,"0","Total","training",FALSE,"",0.116956814752551
+"SRR2751121","LIBSRR275112","NTg","MRC5",0,42,"0","Total","training",FALSE,"",-0.153144937909632
+"SRR2751122","LIBSRR275112","NTg","MRC5",0,52,"0","Total","training",FALSE,"",-0.0673692075793498
+"SRR2751123","LIBSRR275112","NTg","MRC5",0,52,"0","Total","training",FALSE,"",-0.290280625180241
+"SRR2751124","LIBSRR275112","NTg","MRC5",0,52,"0","Total","training",FALSE,"",-0.0818262368446793
+"SRR2751125","LIBSRR275112","NTg","MRC5",0,62,"0","Total","training",FALSE,"",-0.139856956486689
+"SRR2751126","LIBSRR275112","NTg","MRC5",0,62,"0","Total","training",FALSE,"",0.391717603728633
+"SRR2751127","LIBSRR275112","NTg","MRC5",0,62,"0","Total","training",FALSE,"",-0.172446046036884
+"SRR3096829","LIBSRR309684","NTg","Fibroblast",26,0,"0","mRNA","training",FALSE,"",29.6126163221374
+"SRR3096840","LIBSRR309684","NTg","Fibroblast",85,0,"0","mRNA","training",FALSE,"",80.9312864351212
+"SRR5398434","LIBSRR539844","NTg","Fibroblast",0,-1,"0","mRNA","training",FALSE,"",0.55936547079642
+"SRR5398435","LIBSRR539844","NTg","Fibroblast",0,-1,"0","mRNA","training",FALSE,"",-0.0710494779252112
+"SRR5398440","LIBSRR539844","NTg","Fibroblast",50,-1,"0","mRNA","training",FALSE,"",46.321205813973
+"SRR5398443","LIBSRR539844","NTg","Fibroblast",50,-1,"0","mRNA","training",FALSE,"",45.4477064760213
+"SRR7093813","Fleischer","NTg","Fibroblast",25,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",38.3600626812725
+"SRR7093814","Fleischer","NTg","Fibroblast",26,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",45.4591952259061
+"SRR7093816","Fleischer","NTg","Fibroblast",28,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",38.0593401645454
+"SRR7093817","Fleischer","NTg","Fibroblast",29,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",32.7657717092063
+"SRR7093818","Fleischer","NTg","Fibroblast",29,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",46.4722993685748
+"SRR7093821","Fleischer","NTg","Fibroblast",30,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",48.1284115378139
+"SRR7093825","Fleischer","NTg","Fibroblast",41,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",52.2865290775144
+"SRR7093826","Fleischer","NTg","Fibroblast",47,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",44.8382781278719
+"SRR7093830","Fleischer","NTg","Fibroblast",42,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",22.304176894726
+"SRR7093832","Fleischer","NTg","Fibroblast",41,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",60.5589907755971
+"SRR7093835","Fleischer","NTg","Fibroblast",45,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",40.4739815820672
+"SRR7093837","Fleischer","NTg","Fibroblast",46,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",59.6361159852114
+"SRR7093838","Fleischer","NTg","Fibroblast",47,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",41.7063013703298
+"SRR7093840","Fleischer","NTg","Fibroblast",62,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",59.3200050202997
+"SRR7093842","Fleischer","NTg","Fibroblast",63,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",43.0196962373835
+"SRR7093843","Fleischer","NTg","Fibroblast",64,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",70.0197459993809
+"SRR7093857","Fleischer","NTg","Fibroblast",84,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",51.9180035951135
+"SRR7093858","Fleischer","NTg","Fibroblast",84,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",59.3720641141733
+"SRR7093859","Fleischer","NTg","Fibroblast",84,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",45.0908749700324
+"SRR7093860","Fleischer","NTg","Fibroblast",84,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",48.7000226983605
+"SRR7093862","Fleischer","NTg","Fibroblast",86,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",122.506824231121
+"SRR7093865","Fleischer","NTg","Fibroblast",87,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",90.873229392294
+"SRR7093866","Fleischer","NTg","Fibroblast",87,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",76.817233622006
+"SRR7093867","Fleischer","NTg","Fibroblast",87,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",80.029713332948
+"SRR7093868","Fleischer","NTg","Fibroblast",88,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",62.0164028874015
+"SRR7093870","Fleischer","NTg","Fibroblast",90,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",62.7041122535602
+"SRR7093871","Fleischer","NTg","Fibroblast",91,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",77.8929536344325
+"SRR7093873","Fleischer","NTg","Fibroblast",96,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",93.1539511969129
+"SRR7093874","Fleischer","NTg","Fibroblast",1,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",8.74150580702319
+"SRR7093875","Fleischer","NTg","Fibroblast",2,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",11.8647728042532
+"SRR7093878","Fleischer","NTg","Fibroblast",5,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",34.4639139100282
+"SRR7093882","Fleischer","NTg","Fibroblast",8,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",25.4098484444006
+"SRR7093883","Fleischer","NTg","Fibroblast",8,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",9.93418766953162
+"SRR7093886","Fleischer","NTg","Fibroblast",10,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",8.24658082121124
+"SRR7093887","Fleischer","NTg","Fibroblast",11,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",30.9099020450512
+"SRR7093888","Fleischer","NTg","Fibroblast",11,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",28.0005033173195
+"SRR7093889","Fleischer","NTg","Fibroblast",12,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",26.6227989872931
+"SRR7093894","Fleischer","NTg","Fibroblast",19,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",30.5448273377468
+"SRR7093897","Fleischer","NTg","Fibroblast",19,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",35.8122515505086
+"SRR7093898","Fleischer","NTg","Fibroblast",20,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",35.0841766709774
+"SRR7093900","Fleischer","NTg","Fibroblast",31,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",32.7583136066882
+"SRR7093902","Fleischer","NTg","Fibroblast",32,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",28.7460948544057
+"SRR7093904","Fleischer","NTg","Fibroblast",33,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",36.663951517574
+"SRR7093909","Fleischer","NTg","Fibroblast",39,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",36.7621915682847
+"SRR7093912","Fleischer","NTg","Fibroblast",55,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",43.109004489807
+"SRR7093913","Fleischer","NTg","Fibroblast",57,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",40.4014624871316
+"SRR7093914","Fleischer","NTg","Fibroblast",60,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",47.3942054401852
+"SRR7093916","Fleischer","NTg","Fibroblast",75,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",53.3558362868954
+"SRR7093917","Fleischer","NTg","Fibroblast",78,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",51.229997449885
+"SRR7093925","Fleischer","NTg","Fibroblast",92,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",80.7880312271761
+"SRR7093931","Fleischer","NTg","Fibroblast",23,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",34.9214542318998
+"SRR7093932","Fleischer","NTg","Fibroblast",26,-1,"0","mRNA","validation",FALSE,"Data used in process selection (SelectProcesses.R)",46.5698284789226
+"S1","LIB047784","NTg","AG04054B",29,3,"0","Total","validation",TRUE,"",48.5327657295571
+"S13","LIB048130","NTg","AG04054B",29,4,"0","Total","validation",TRUE,"",53.3015196240194
+"S25","LIB049469","NTg","AG05271B",73,16,"0","Total","validation",FALSE,"Data used in process selection (SelectProcesses.R)",49.2364754807557
+"S54","LIB052643","mTagBFP2","AG12657",55,11,"1000","mRNA","validation",TRUE,"",58.6932768965829
+"S55","LIB052643","mTagBFP2","AG16359",79,12,"1000","mRNA","validation",TRUE,"",69.7529946937949
+"A185","LIB052667","NTg","AG12657",55,9,"1000","mRNA","validation",TRUE,"",49.3098693005164
+"B107","LIB052667","mTagBFP2","AG06294A",65,10,"1000","mRNA","validation",TRUE,"",31.0720936344822
+"B108","LIB052667","mTagBFP2","AG06294A",65,10,"1000","mRNA","validation",TRUE,"",74.947753037327
+"B109","LIB052667","NTg","AG06294A",65,5,"1000","mRNA","validation",TRUE,"",82.7208476261946
+"B110","LIB052667","NTg","AG06294A",65,5,"1000","mRNA","validation",TRUE,"",77.5575048684808
+"C182","LIB052667","mTagBFP2","AG16359",79,13,"1000","mRNA","validation",TRUE,"",78.0639042772178
+"C184","LIB052667","NTg","AG16359",79,10,"1000","mRNA","validation",TRUE,"",87.4268375994455
+"S110","LIB053907","mTagBFP2","AG06294A",65,9,"2000","mRNA","validation",TRUE,"",60.668234677472
+"S112","LIB053907","NTg","AG06294A",65,7,"0","mRNA","validation",TRUE,"",66.815757079231
+"S130","LIB053907","mTagBFP2","AG16359",79,13,"2000","mRNA","validation",TRUE,"",69.400510100158
+"S133","LIB053907","NTg","AG16359",79,9,"0","mRNA","validation",TRUE,"",77.3621610695796
+"S138","LIB053907","mTagBFP2","AG16359",79,11,"2000","mRNA","validation",TRUE,"",74.0450994599403
+"S139","LIB053907","mTagBFP2","AG16359",79,11,"2000","mRNA","validation",TRUE,"",79.0416694424906
+"S91","LIB053907","mTagBFP2","AG12657",55,11,"2000","mRNA","validation",TRUE,"",51.5414731722851
+"S173","LIB054839","mTagBFP2","AG13369",68,12,"2000","mRNA","validation",TRUE,"",70.6169956452405
+"S182","LIB054839","mTagBFP2","AG09697",67,9,"2000","mRNA","validation",TRUE,"",82.5065287746842
+"S183","LIB054839","mTagBFP2","AG09697",67,9,"2000","mRNA","validation",TRUE,"",80.059536194839
+"S228","LIB054839","mTagBFP2","AG09697",67,8,"2000","mRNA","validation",TRUE,"",70.4684565410227
+"S230","LIB054839","NTg","AG09697",67,5,"0","mRNA","validation",TRUE,"",69.800926681226
+"S233","LIB054839","NTg","AG12657",55,9,"0","mRNA","validation",TRUE,"",49.7458234089169
+"S256","LIB054839","NTg","AG13369",68,9,"2000","mRNA","validation",TRUE,"",59.3867740510862
+"S277","LIB054839","mTagBFP2","AG12587",69,12,"2000","mRNA","validation",TRUE,"",69.1868732348236
+"S278","LIB054839","NTg","AG12587",69,9,"2000","mRNA","validation",TRUE,"",63.7648360710095
+"S288","LIB054839","NTg","AG16359",79,10,"1000","mRNA","validation",TRUE,"",79.239409621013
+"ERR1377118","LIBERR137716","NTg","dermalfibroblast",19,-1,"0","mRNA","validation",TRUE,"",42.175892627298
+"ERR1377138","LIBERR137716","NTg","dermalfibroblast",41,-1,"0","mRNA","validation",TRUE,"",48.3378579515456
+"ERR1377146","LIBERR137716","NTg","dermalfibroblast",45,-1,"0","mRNA","validation",TRUE,"",62.3444635174301
+"ERR1377160","LIBERR137716","NTg","dermalfibroblast",62,-1,"0","mRNA","validation",TRUE,"",60.3996185051891
+"ERR1377161","LIBERR137716","NTg","dermalfibroblast",62,-1,"0","mRNA","validation",TRUE,"",63.6143386528856
+"ERR1377164","LIBERR137716","NTg","dermalfibroblast",65,-1,"0","mRNA","validation",TRUE,"",45.4101454491952
+"ERR1377168","LIBERR137716","NTg","dermalfibroblast",66,-1,"0","mRNA","validation",TRUE,"",31.5756381873364
+"ERR2608892","LIBERR260891","NTg","Fibroblast",0,-1,"0","Total","validation",TRUE,"",9.57986735074791
+"ERR2608894","LIBERR260891","NTg","Fibroblast",10,-1,"0","Total","validation",TRUE,"",13.9061928885568
+"ERR2608907","LIBERR260891","NTg","Fibroblast",0,-1,"0","Total","validation",TRUE,"",6.19392331782489
+"ERR2608914","LIBERR260891","NTg","Fibroblast",87,-1,"0","Total","validation",TRUE,"",73.8622665797581
+"ERR2699928","LIBERR270009","NTg","ciwj",37,0,"0","mRNA","validation",TRUE,"",50.1320095531754
+"ERR2699937","LIBERR270009","NTg","eiwy",67,0,"0","mRNA","validation",TRUE,"",43.7634096180287
+"ERR2699945","LIBERR270009","NTg","fawm",72,0,"0","mRNA","validation",TRUE,"",72.9057277375645
+"ERR2699955","LIBERR270009","NTg","garx",52,0,"0","mRNA","validation",TRUE,"",68.2479943003931
+"ERR2699957","LIBERR270009","NTg","gesg",62,0,"0","mRNA","validation",TRUE,"",42.740091777029
+"ERR2699962","LIBERR270009","NTg","hehd",62,0,"0","mRNA","validation",TRUE,"",60.1775319536332
+"ERR2699964","LIBERR270009","NTg","heja",72,0,"0","mRNA","validation",TRUE,"",60.4018498093433
+"ERR2699970","LIBERR270009","NTg","hipn",57,0,"0","mRNA","validation",TRUE,"",68.5561768997437
+"ERR2699973","LIBERR270009","NTg","ieki",57,0,"0","mRNA","validation",TRUE,"",61.9904765331627
+"ERR2699976","LIBERR270009","NTg","jogf",32,0,"0","mRNA","validation",TRUE,"",71.6784427426156
+"ERR2699996","LIBERR270009","NTg","miaj",52,0,"0","mRNA","validation",TRUE,"",59.8702276952409
+"ERR2700003","LIBERR270009","NTg","oaaz",72,0,"0","mRNA","validation",TRUE,"",61.5337038847968
+"ERR2700007","LIBERR270009","NTg","oicx",67,0,"0","mRNA","validation",TRUE,"",59.2718609389759
+"ERR2700009","LIBERR270009","NTg","oilg",67,0,"0","mRNA","validation",TRUE,"",60.1052789238875
+"ERR2700025","LIBERR270009","NTg","puie",62,0,"0","mRNA","validation",TRUE,"",66.6236087746089
+"ERR2700026","LIBERR270009","NTg","puie",62,0,"0","mRNA","validation",TRUE,"",66.7117518067492
+"ERR2700032","LIBERR270009","NTg","qayj",62,0,"0","mRNA","validation",TRUE,"",66.4944036223289
+"ERR2700036","LIBERR270009","NTg","qonc",67,0,"0","mRNA","validation",TRUE,"",59.7810024258335
+"ERR2700048","LIBERR270009","NTg","sehl",57,0,"0","mRNA","validation",TRUE,"",47.3662608604704
+"ERR2700050","LIBERR270009","NTg","sohd",72,0,"0","mRNA","validation",TRUE,"",45.6624150600853
+"ERR2700066","LIBERR270009","NTg","vils",37,0,"0","mRNA","validation",TRUE,"",57.8475398576163
+"ERR2700069","LIBERR270009","NTg","wahn",67,0,"0","mRNA","validation",TRUE,"",55.0967770142215
+"ERR2700071","LIBERR270009","NTg","wetu",57,0,"0","mRNA","validation",TRUE,"",55.7847928019957
+"ERR2700073","LIBERR270009","NTg","wopl",57,0,"0","mRNA","validation",TRUE,"",48.3333969439257
+"ERR2700080","LIBERR270009","NTg","xugn",67,0,"0","mRNA","validation",TRUE,"",64.6216648387259
+"ERR2700083","LIBERR270009","NTg","xuja",47,0,"0","mRNA","validation",TRUE,"",45.800390968974
+"ERR2700086","LIBERR270009","NTg","zihe",77,0,"0","mRNA","validation",TRUE,"",57.7335323538369
+"SRR10836664","LIBSRR108366","NTg","Fib",67,0,"0","mRNA","validation",TRUE,"",81.4314856049066
+"SRR10836665","LIBSRR108366","NTg","Fib",69,0,"0","mRNA","validation",TRUE,"",53.9702321357368
+"SRR10836667","LIBSRR108366","NTg","Fib",12,0,"0","mRNA","validation",TRUE,"",23.1512619299516
+"SRR15095919","LIBSRR150962","NTg","hFB12",18,24,"0","Total","validation",TRUE,"",17.2578306132381
+"SRR15095924","LIBSRR150962","NTg","hFB13",18,6,"0","Total","validation",TRUE,"",20.2557509671148
+"SRR15095927","LIBSRR150962","NTg","hFB13",18,15,"0","Total","validation",TRUE,"",17.6646227593361
+"SRR15095929","LIBSRR150962","NTg","hFB13",18,21,"0","Total","validation",TRUE,"",19.7560033395096
+"SRR15095930","LIBSRR150962","NTg","hFB13",18,24,"0","Total","validation",TRUE,"",23.3827512177417
+"SRR15095937","LIBSRR150962","NTg","hFB14",0,16,"0","Total","validation",TRUE,"",0.0515188296357043
+"SRR15095941","LIBSRR150962","NTg","hFB14",0,31,"0","Total","validation",TRUE,"",0.391882767496624
+"SRR15096002","LIBSRR150962","NTg","",18,0,"0","Total","validation",TRUE,"",21.0728447626778
+"SRR15096155","LIBSRR150962","NTg","hFB12",18,25,"0","Total","validation",TRUE,"",12.5338171117148
+"SRR15096195","LIBSRR150962","NTg","hFB13",18,12,"0","Total","validation",TRUE,"",16.0623247956895
+"SRR15096197","LIBSRR150962","NTg","hFB13",18,14,"0","Total","validation",TRUE,"",12.5963796610881
+"SRR15096199","LIBSRR150962","NTg","hFB13",18,16,"0","Total","validation",TRUE,"",12.3222939778621
+"SRR15096200","LIBSRR150962","NTg","hFB13",18,17,"0","Total","validation",TRUE,"",7.38857984118432
+"SRR15096236","LIBSRR150962","NTg","",18,0,"0","Total","validation",TRUE,"",13.6018244900668
+"SRR1736310","LIBSRR173636","NTg","MRC5",0,38,"0","Total","validation",TRUE,"",0.2989670985933
+"SRR1736317","LIBSRR173636","NTg","MRC5",0,42,"0","Total","validation",TRUE,"",0.221384577031744
+"SRR1736328","LIBSRR173636","NTg","MRC5",0,52,"0","Total","validation",TRUE,"",-0.164947647934619
+"SRR1736338","LIBSRR173636","NTg","HFF",0,22,"0","Total","validation",TRUE,"",-0.26711016535817
+"SRR1736344","LIBSRR173636","NTg","HFF",0,26,"0","Total","validation",TRUE,"",0.116638473834565
+"SRR1736349","LIBSRR173636","NTg","HFF",0,30,"0","Total","validation",TRUE,"",0.112340282184444
+"SRR1736355","LIBSRR173636","NTg","HFF",0,34,"0","Total","validation",TRUE,"",-0.115271591426358
+"SRR1736356","LIBSRR173636","NTg","HFF",0,34,"0","Total","validation",TRUE,"",-0.356453338235916
+"SRR1736360","LIBSRR173636","NTg","HFF",0,58,"0","Total","validation",TRUE,"",-0.154789409935853
+"SRR1736368","LIBSRR173636","NTg","HFF",0,74,"0","Total","validation",TRUE,"",-0.0215630017810045
+"SRR1660543","LIBSRR275112","NTg","HFF",0,16,"0","Total","validation",TRUE,"",-0.107951145244422
+"SRR1660552","LIBSRR275112","NTg","IMR90",0,57,"0","Total","validation",TRUE,"",-0.189371573754385
+"SRR1660556","LIBSRR275112","NTg","WI38",0,35,"0","Total","validation",TRUE,"",-0.185273747883437
+"SRR1660558","LIBSRR275112","NTg","WI38",0,57,"0","Total","validation",TRUE,"",0.270052003227831
+"SRR2751112","LIBSRR275112","NTg","HFF",0,26,"0","Total","validation",TRUE,"",0.4366805954632
+"SRR2751113","LIBSRR275112","NTg","HFF",0,46,"0","Total","validation",TRUE,"",-0.20898517858143
+"SRR3096828","LIBSRR309684","NTg","Fibroblast",26,0,"0","mRNA","validation",TRUE,"",65.7782864927486
+"SRR3096832","LIBSRR309684","NTg","Fibroblast",33,0,"0","mRNA","validation",TRUE,"",93.2918206100475
+"SRR3096833","LIBSRR309684","NTg","Fibroblast",33,0,"0","mRNA","validation",TRUE,"",27.2882704595587
+"SRR3096841","LIBSRR309684","NTg","Fibroblast",85,0,"0","mRNA","validation",TRUE,"",14.7773601818184
+"SRR3096848","LIBSRR309684","NTg","Fibroblast",47,0,"0","mRNA","validation",TRUE,"",90.8283973544517
+"SRR3096849","LIBSRR309684","NTg","Fibroblast",47,0,"0","mRNA","validation",TRUE,"",11.9354381192726

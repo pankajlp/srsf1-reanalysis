@@ -1,0 +1,36 @@
+mice: 19  deaths: 19  censored: 0 
+group A (n=10): 778 818 851 872 872 900 901 925 959 972 | median 886 d
+group B (n=9): 617 699 718 721 778 785 799 806 865 | median 778 d
+
+median ratio A/B = 1.139  (a 13.9% extension; the paper says 14%)
+mean   ratio A/B = 1.173  (17.3%)
+
+--- tests ---
+Wilcoxon rank-sum:            p = 0.0007
+Welch t-test on lifespan:     p = 0.0007 (diff 131 d, 95% CI 65 to 196)
+log-rank (no censoring):      chi2 = 13.81, p = 0.0002
+permutation on median ratio:  p = 0.0076 (two-sided)
+
+--- fragility of the median ---
+drop one treated mouse: extension ranges 12.1% to 15.7%
+drop one control mouse: extension ranges 13.4% to 18.2%
+bootstrap 95% CI on the median ratio: 1.078 to 1.288  (8% to 29% extension)
+
+--- frailty ---
+observations: 339 over weeks 82 - 137 on 19 mice
+mice reaching sustained onset: SRSF1 6, GFP 4
+mean onset: SRSF1 847.0 d, GFP 719.2 d, difference +127.8 d
+  t-test (equal variance): p = 0.0315   <- the paper's analysis
+  Welch t-test:            p = 0.0668   <- their script reports this too
+  Wilcoxon:                p = 0.0381
+  leave one mouse out:     p ranges 0.0083 to 0.0877
+
+Threshold sensitivity (their four cuts), mean onset difference:
+  FI >= 0.16: SRSF1 6 mice, GFP 6 mice, difference   +110 d, t-test p = 0.044
+  FI >= 0.18: SRSF1 6 mice, GFP 4 mice, difference   +128 d, t-test p = 0.032
+  FI >= 0.20: SRSF1 6 mice, GFP 3 mice, difference   +119 d, t-test p = 0.074
+  FI >= 0.22: SRSF1 3 mice, GFP 3 mice, difference   +147 d, t-test p = 0.134
+
+The abstract reports a 44% reduction in frailty progression; the deposited
+analysis is an onset delay, and its p-value sits either side of 0.05 depending
+on the test and on which mouse is left out.

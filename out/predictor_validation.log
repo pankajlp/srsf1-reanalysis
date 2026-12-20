@@ -1,0 +1,32 @@
+training cohort: 143 samples, ages 1-96
+genes after expression filter: 11639 
+
+================ real ages ================
+genes selected: 146  (AIC optimum at 133 genes)
+(a) in-sample fit, selection on all data       r = 0.999   R2 = 0.998   MAE = 1.15 y
+(b) CV of the ridge, genes picked on all data  r = 0.963   R2 = 0.928   MAE = 6.25 y
+(c) nested CV, genes reselected per fold       r = 0.811   R2 = 0.658   MAE = 14.51 y
+
+================ permuted ages (any accuracy here is leakage) ================
+genes selected: 146  (AIC optimum at 134 genes)
+(a) in-sample fit, selection on all data       r = 1.000   R2 = 1.000   MAE = 0.47 y
+(b) CV of the ridge, genes picked on all data  r = 0.896   R2 = 0.804   MAE = 10.66 y
+(c) nested CV, genes reselected per fold       r = -0.042   R2 = 0.002   MAE = 38.30 y
+
+--- scheme (b) on 10 independent age permutations ---
+          r    R2    mae
+ [1,] 0.862 0.743 12.099
+ [2,] 0.863 0.745 11.969
+ [3,] 0.907 0.823  9.951
+ [4,] 0.878 0.771 11.280
+ [5,] 0.870 0.757 11.758
+ [6,] 0.863 0.744 11.479
+ [7,] 0.907 0.823  9.658
+ [8,] 0.859 0.739 12.380
+ [9,] 0.926 0.858  8.898
+[10,] 0.833 0.693 12.277
+median R2 from pure noise under the paper's scheme: 0.751 (range 0.693-0.858)
+
+--- summary ---
+real data:     paper's scheme MAE 6.25 y  ->  honest MAE 14.51 y  (2.3x worse)
+permuted ages: paper's scheme MAE 10.66 y  ->  honest MAE 38.30 y

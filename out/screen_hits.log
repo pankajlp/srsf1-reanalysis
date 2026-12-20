@@ -1,0 +1,78 @@
+samples with an induced transgene: 636 
+lines: AG06294A, AG09697, AG12587, AG12657, AG13369, AG13369 , AG16359, F3 
+cDNAs: 100 
+negative control used: mTagBFP2 
+
+--- control spread per line ---
+  AG06294A     n= 5  age effect mean   -3.8 y, sd  17.6 y
+  AG09697      n= 4  age effect mean    9.0 y, sd   6.2 y
+  AG12657      n= 8  age effect mean    0.3 y, sd   4.2 y
+  AG13369      n= 4  age effect mean    0.9 y, sd   4.2 y
+  AG16359      n=10  age effect mean   -3.6 y, sd   4.2 y
+
+tested here: 97 cDNAs x 5 lines = 262 comparisons
+cDNAs with z < -1.65 in at least one line: 10
+cDNAs with z >  1.65 in at least one line: 63
+
+--- what chance alone gives ---
+P(z < -1.65) per comparison: 0.0495
+expected age-reducing hits over 262 comparisons: 13.0
+P(a cDNA is a hit in >=1 of 5 lines): 0.224
+expected cDNAs significant in >=1 line: 21.7  (the paper reports 9)
+P(>= 9 such cDNAs by chance alone): 1.000
+Bonferroni threshold for 262 comparisons at 0.05: |z| > 3.73
+cDNAs passing that threshold in >=1 line: 22
+
+--- SRSF1 ---
+     line  gene n effect      z
+ AG06294A SRSF1 4   -5.6 -0.317
+  AG09697 SRSF1 2  -27.9 -4.526
+  AG12657 SRSF1 4  -22.3 -5.330
+  AG13369 SRSF1 2  -29.1 -6.919
+  AG16359 SRSF1 4  -19.7 -4.639
+  AG06294A     SRSF1 ranks 2 of 59 by age reduction
+  AG09697      SRSF1 ranks 2 of 9 by age reduction
+  AG12657      SRSF1 ranks 2 of 92 by age reduction
+  AG13369      SRSF1 ranks 2 of 9 by age reduction
+  AG16359      SRSF1 ranks 1 of 93 by age reduction
+
+--- the nine reported hits ---
+     line    gene n   effect       z
+  AG12657   ACTG1 2  15.3507  3.6754
+  AG16359   ACTG1 2   5.6258  1.3269
+ AG06294A    ESR1 2   8.9253  0.5060
+  AG12657    ESR1 2   0.6808  0.1630
+  AG16359    ESR1 2   8.6431  2.0386
+  AG12657    NPM1 2  18.5770  4.4479
+  AG16359    NPM1 2   9.5560  2.2539
+ AG06294A    P4HB 2  12.6841  0.7191
+  AG12657    P4HB 2  15.6847  3.7554
+  AG16359    P4HB 2  15.9942  3.7725
+ AG06294A  RNASEL 2   9.2403  0.5239
+  AG09697  RNASEL 2  -8.6849 -1.4097
+  AG12657  RNASEL 4   1.9927  0.4771
+  AG13369  RNASEL 2   1.9267  0.4574
+  AG16359  RNASEL 4  -2.0829 -0.4913
+ AG06294A   SIRT1 4  27.0232  1.5320
+  AG09697   SIRT1 2  18.8391  3.0579
+  AG12657   SIRT1 4  10.4975  2.5134
+  AG13369   SIRT1 2   3.4076  0.8090
+  AG16359   SIRT1 4  13.0356  3.0747
+ AG06294A SLC2A13 4   4.0852  0.2316
+  AG09697 SLC2A13 2  -3.0042 -0.4876
+  AG12657 SLC2A13 4   1.2692  0.3039
+  AG13369 SLC2A13 2  -0.0692 -0.0164
+  AG16359 SLC2A13 4  -5.9104 -1.3941
+ AG06294A   SRSF1 4  -5.5971 -0.3173
+  AG09697   SRSF1 2 -27.8846 -4.5261
+  AG12657   SRSF1 4 -22.2617 -5.3301
+  AG13369   SRSF1 2 -29.1420 -6.9190
+  AG16359   SRSF1 4 -19.6695 -4.6394
+ AG06294A   SUMO1 4   4.8894  0.2772
+  AG12657   SUMO1 2  11.5154  2.7571
+  AG16359   SUMO1 2   5.9334  1.3995
+ AG06294A   WDTC1 4  13.8701  0.7863
+  AG09697   WDTC1 2  -7.4299 -1.2060
+  AG12657   WDTC1 4  -5.0317 -1.2047
+  AG13369   WDTC1 2   7.5772  1.7990
+  AG16359   WDTC1 4 -13.7780 -3.2498

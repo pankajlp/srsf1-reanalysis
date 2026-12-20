@@ -1,0 +1,6 @@
+Rlib/
+.DS_Store
+data/*.txt.gz
+data/hgnc_complete_set.txt
+data/GSE325735_series.txt
+data/GSE113957_series.txt
