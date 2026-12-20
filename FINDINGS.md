@@ -117,6 +117,19 @@ for 69, 66.9 for 68 — with a within-donor standard deviation of about 5 years
 across 6 Coriell lines with 3 or more samples. So it is a usable relative readout
 on those lines even though it orders adults poorly in general.
 
+This is also not a modelling fault, which is worth saying plainly. Building a
+predictor from scratch on the same training cohort (GSE113957, 143 donors aged
+1-96), selecting genes and fitting ridge regression inside each outer
+cross-validation fold so that nothing about a held-out donor informs its own
+prediction, gives out-of-fold r = 0.85 and a mean absolute error of 12.2 years
+across the full span — close to the published model — and it fails the same way,
+losing to the band's own mean from a 40-year window downward. For contrast, four
+published DNA methylation clocks applied to a 656-adult blood cohort (GSE40279)
+keep an error of 2.3 to 5.5 years at every band width tested and still beat the
+band mean in windows of 10 to 30 years. So what the comparison exposes is the
+resolution available from fibroblast expression as an age readout, not the way
+this particular model was fitted.
+
 A separate check, `predictor_validation.R`, shows why the published pipeline's
 design matters. The preprint describes choosing the predictor's genes by stepwise
 AIC against sample age *before* validation. Emulating that on the training cohort
