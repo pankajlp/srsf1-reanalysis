@@ -23,8 +23,8 @@ reproduces exactly from the authors' own data and is robust. SRSF1's effect on t
 screen readout is large and consistent, and it clears a Bonferroni-corrected
 threshold in four of five fibroblast lines, so it does not depend on the paper's
 loose hit threshold. Two things do not hold up: the predictor's accuracy is
-produced almost entirely by the wide age span of its validation set, and within
-adults it carries little usable signal; and several of the other nine reported
+produced almost entirely by the wide age span of its validation set, and among
+donors aged 30 and over it carries little usable signal; and several of the other nine reported
 hits do not reach significance in the authors' own published predictions.
 
 ---
@@ -101,8 +101,8 @@ against predicting the mean age of the band and ignoring expression entirely:
 | 50 and over | 57 | 0.227 | 0.367 | 10.14 y | **6.15 y** |
 | 55 to 79 (the screen's own lines) | 53 | 0.455 | 0.445 | 8.88 y | **5.35 y** |
 
-In every adult band the predictor's absolute error is *larger* than that of a
-constant. Among the 67 adults aged 32–87 its correlation with age is r = 0.201
+The predictor beats the constant across all adults (18 and over), but in every band
+starting at age 30 or later its absolute error is *larger* than the constant's. Among the 67 adults aged 32–87 its correlation with age is r = 0.201
 (95% CI −0.041 to 0.421, p = 0.102; Spearman rho = 0.313, p = 0.010). The
 headline r = 0.85 is earned by telling children from the elderly.
 
@@ -209,7 +209,7 @@ comparable.
 | 14% median lifespan extension in aged mice | **Reproduces**; log-rank p = 0.0002, robust to leaving any mouse out |
 | 44% reduction in frailty progression | Marginal: +128 d onset delay on 6 vs 4 mice, p = 0.03–0.13 across tests and thresholds |
 | Predictor accuracy (R² 0.96, MAE ~4 y) | Training-set figure; held-out MAE is 9.6–11.3 y |
-| Predictor measures aging within adults | **Not supported**: worse than a constant in every adult band |
+| Predictor measures aging among donors aged 30 and over | **Not supported**: worse than a constant in every band from age 30 up |
 | Predictor usable as a relative readout on the screen's lines | Supported; within-donor sd about 5 y, well calibrated |
 | Screen threshold \|z\| > 1.65 identifies hits | **Not supported**: uncorrected over 262 comparisons, and 63 cDNAs pass it upward |
 | SRSF1 is a genuine outlier in the screen | **Supported**; clears Bonferroni in four of five lines |

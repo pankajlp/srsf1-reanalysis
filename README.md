@@ -9,7 +9,7 @@ doi:[10.1038/s43587-026-01234-8](https://doi.org/10.1038/s43587-026-01234-8).
 extension reproduces and is robust, and SRSF1's effect in the screen is a genuine
 outlier that clears a corrected threshold in four of five fibroblast lines. The
 transcriptomic age predictor's reported accuracy, though, comes from the wide age
-span of its validation set — within adults it is no better than predicting the
+span of its validation set — among donors aged 30 and over it does worse than predicting the
 mean age — and two of the other reported hits do not reach significance in the
 authors' own published predictions.
 
